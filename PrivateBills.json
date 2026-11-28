@@ -1,0 +1,882 @@
+[
+  {
+    "id": "2026-05",
+    "closed": true,
+    "rows": [
+      {
+        "id": "2026-05-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 0.0,
+        "rate": 0.5,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-3",
+        "name": "FSD BELAGAVI",
+        "bill": 6779606.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 10100.0
+      },
+      {
+        "id": "2026-05-4",
+        "name": "FSD UNKAL",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.0,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-6",
+        "name": "CWC HUBBALLI",
+        "bill": 0.0,
+        "rate": 0.0,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-7",
+        "name": "CWC GADAG",
+        "bill": 0.0,
+        "rate": 0.0,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 5829066.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 8700.0
+      },
+      {
+        "id": "2026-05-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.0,
+        "halfOverride": null,
+        "received": 0
+      },
+      {
+        "id": "2026-05-13",
+        "name": "PWS CHIKKODI",
+        "bill": 3195976.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 4793.0
+      },
+      {
+        "id": "2026-05-14",
+        "name": "PWS BELAGAVI",
+        "bill": 4253725.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 6380.0
+      }
+    ]
+  },
+  {
+    "id": "2026-06",
+    "closed": true,
+    "rows": [
+      {
+        "id": "2026-06-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 4029567.0,
+        "rate": 0.5,
+        "halfOverride": 11000.0,
+        "received": 11000.0
+      },
+      {
+        "id": "2026-06-3",
+        "name": "FSD BELAGAVI",
+        "bill": 5807993.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 8700.0
+      },
+      {
+        "id": "2026-06-4",
+        "name": "FSD UNKAL",
+        "bill": 25175.0,
+        "rate": 0.3,
+        "halfOverride": 0.0,
+        "received": 0.0
+      },
+      {
+        "id": "2026-06-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 5567308.0,
+        "rate": 0.3,
+        "halfOverride": 9000.0,
+        "received": 9000.0
+      },
+      {
+        "id": "2026-06-6",
+        "name": "CWC HUBBALLI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-06-7",
+        "name": "CWC GADAG",
+        "bill": 5010152.0,
+        "rate": 0.3,
+        "halfOverride": 7100.0,
+        "received": 7100.0
+      },
+      {
+        "id": "2026-06-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 4873891.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 7300.0
+      },
+      {
+        "id": "2026-06-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 1571664.0,
+        "rate": 0.3,
+        "halfOverride": 2000.0,
+        "received": 2000.0
+      },
+      {
+        "id": "2026-06-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 12076947.0,
+        "rate": 0.3,
+        "halfOverride": 17500.0,
+        "received": 17500.0
+      },
+      {
+        "id": "2026-06-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 14214739.0,
+        "rate": 0.3,
+        "halfOverride": 21000.0,
+        "received": 21000.0
+      },
+      {
+        "id": "2026-06-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 3332736.0,
+        "rate": 0.3,
+        "halfOverride": 5000.0,
+        "received": 5000.0
+      },
+      {
+        "id": "2026-06-13",
+        "name": "PWS CHIKKODI",
+        "bill": 5534189.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 8300.0
+      },
+      {
+        "id": "2026-06-14",
+        "name": "PWS BELAGAVI",
+        "bill": 3787187.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 5680.0
+      }
+    ]
+  },
+  {
+    "id": "2026-07",
+    "closed": true,
+    "rows": [
+      {
+        "id": "2026-07-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 9491427.0,
+        "rate": 0.5,
+        "halfOverride": 24000.0,
+        "received": 24000.0
+      },
+      {
+        "id": "2026-07-3",
+        "name": "FSD BELAGAVI",
+        "bill": 4559553.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 6800.0
+      },
+      {
+        "id": "2026-07-4",
+        "name": "FSD UNKAL",
+        "bill": 2127993.0,
+        "rate": 0.3,
+        "halfOverride": 3100.0,
+        "received": 3100.0
+      },
+      {
+        "id": "2026-07-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 5321858.0,
+        "rate": 0.3,
+        "halfOverride": 8000.0,
+        "received": 8000.0
+      },
+      {
+        "id": "2026-07-6",
+        "name": "CWC HUBBALLI",
+        "bill": 779520.0,
+        "rate": 0.3,
+        "halfOverride": 1000.0,
+        "received": 1000.0
+      },
+      {
+        "id": "2026-07-7",
+        "name": "CWC GADAG",
+        "bill": 4694550.0,
+        "rate": 0.3,
+        "halfOverride": 7100.0,
+        "received": 7100.0
+      },
+      {
+        "id": "2026-07-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 1302428.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 1900.0
+      },
+      {
+        "id": "2026-07-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 2244588.0,
+        "rate": 0.3,
+        "halfOverride": 3000.0,
+        "received": 3000.0
+      },
+      {
+        "id": "2026-07-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 8357664.0,
+        "rate": 0.3,
+        "halfOverride": 12000.0,
+        "received": 12000.0
+      },
+      {
+        "id": "2026-07-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 9802989.0,
+        "rate": 0.3,
+        "halfOverride": 15000.0,
+        "received": 15000.0
+      },
+      {
+        "id": "2026-07-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 2455577.0,
+        "rate": 0.3,
+        "halfOverride": 4000.0,
+        "received": 4000.0
+      },
+      {
+        "id": "2026-07-13",
+        "name": "PWS CHIKKODI",
+        "bill": 2062936.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 3000.0
+      },
+      {
+        "id": "2026-07-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2026-08",
+    "closed": false,
+    "rows": [
+      {
+        "id": "2026-08-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 6251622.0,
+        "rate": 0.5,
+        "halfOverride": 15000.0,
+        "received": 15000.0
+      },
+      {
+        "id": "2026-08-3",
+        "name": "FSD BELAGAVI",
+        "bill": 7686738.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 11500.0
+      },
+      {
+        "id": "2026-08-4",
+        "name": "FSD UNKAL",
+        "bill": 692429.0,
+        "rate": 0.3,
+        "halfOverride": 1000.0,
+        "received": 1000.0
+      },
+      {
+        "id": "2026-08-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 6449293.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-08-6",
+        "name": "CWC HUBBALLI",
+        "bill": 652660.0,
+        "rate": 0.3,
+        "halfOverride": 7000.0,
+        "received": 7000.0
+      },
+      {
+        "id": "2026-08-7",
+        "name": "CWC GADAG",
+        "bill": 4034359.0,
+        "rate": 0.3,
+        "halfOverride": 6000.0,
+        "received": 6000.0
+      },
+      {
+        "id": "2026-08-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 4154554.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 5000.0
+      },
+      {
+        "id": "2026-08-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 358643.0,
+        "rate": 0.3,
+        "halfOverride": 500.0,
+        "received": 500.0
+      },
+      {
+        "id": "2026-08-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 2432833.0,
+        "rate": 0.3,
+        "halfOverride": 3500.0,
+        "received": 3500.0
+      },
+      {
+        "id": "2026-08-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 9439471.0,
+        "rate": 0.3,
+        "halfOverride": 14000.0,
+        "received": 14000.0
+      },
+      {
+        "id": "2026-08-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 95750.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-08-13",
+        "name": "PWS CHIKKODI",
+        "bill": 3630754.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 5400.0
+      },
+      {
+        "id": "2026-08-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2026-09",
+    "closed": false,
+    "rows": [
+      {
+        "id": "2026-09-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 6693682.0,
+        "rate": 0.5,
+        "halfOverride": 16500.0,
+        "received": 16500.0
+      },
+      {
+        "id": "2026-09-3",
+        "name": "FSD BELAGAVI",
+        "bill": 9612140.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-4",
+        "name": "FSD UNKAL",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 5066302.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-6",
+        "name": "CWC HUBBALLI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-7",
+        "name": "CWC GADAG",
+        "bill": 4767584.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 4655296.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 31789.0,
+        "rate": 0.3,
+        "halfOverride": 0.0,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 6744957.0,
+        "rate": 0.3,
+        "halfOverride": 9000.0,
+        "received": 9000.0
+      },
+      {
+        "id": "2026-09-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 9749162.0,
+        "rate": 0.3,
+        "halfOverride": 14500.0,
+        "received": 14500.0
+      },
+      {
+        "id": "2026-09-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 1925110.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-13",
+        "name": "PWS CHIKKODI",
+        "bill": 4565742.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-09-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2026-10",
+    "closed": false,
+    "rows": [
+      {
+        "id": "2026-10-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 5190135.0,
+        "rate": 0.5,
+        "halfOverride": null,
+        "received": 7500.0
+      },
+      {
+        "id": "2026-10-3",
+        "name": "FSD BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-4",
+        "name": "FSD UNKAL",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 3688013.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-6",
+        "name": "CWC HUBBALLI",
+        "bill": 3459944.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-7",
+        "name": "CWC GADAG",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 999144.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 1500.0
+      },
+      {
+        "id": "2026-10-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 1000000.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 1500.0
+      },
+      {
+        "id": "2026-10-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 6831434.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-13",
+        "name": "PWS CHIKKODI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-10-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2026-11",
+    "closed": false,
+    "rows": [
+      {
+        "id": "2026-11-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 3774046.0,
+        "rate": 0.5,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-3",
+        "name": "FSD BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-4",
+        "name": "FSD UNKAL",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-6",
+        "name": "CWC HUBBALLI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-7",
+        "name": "CWC GADAG",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-13",
+        "name": "PWS CHIKKODI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-11-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2026-12",
+    "closed": false,
+    "rows": [
+      {
+        "id": "2026-12-2",
+        "name": "FSD BOMMAPUR",
+        "bill": 0.0,
+        "rate": 0.5,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-3",
+        "name": "FSD BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-4",
+        "name": "FSD UNKAL",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-5",
+        "name": "FSD VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-6",
+        "name": "CWC HUBBALLI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-7",
+        "name": "CWC GADAG",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-8",
+        "name": "KSWC BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-9",
+        "name": "KSWC BAGALKOTE I",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-10",
+        "name": "KSWC BAGALKOTE II",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-11",
+        "name": "KSWC RANIBENNUR",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-12",
+        "name": "KSWC VIJAYAPURA",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-13",
+        "name": "PWS CHIKKODI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      },
+      {
+        "id": "2026-12-14",
+        "name": "PWS BELAGAVI",
+        "bill": 0.0,
+        "rate": 0.3,
+        "halfOverride": null,
+        "received": 0.0
+      }
+    ]
+  }
+]
